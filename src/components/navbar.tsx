@@ -52,13 +52,7 @@ export function Navbar() {
               <Search className="w-5 h-5" />
             </button>
 
-            {/* Login Button */}
-            <Button
-              variant="ghost"
-              className="hidden md:flex text-[#A1A1AA] hover:text-[#FAFAFA] hover:bg-white/5"
-            >
-              登录
-            </Button>
+
 
             {/* Mobile Menu Button */}
             <button
@@ -116,14 +110,7 @@ export function Navbar() {
                   {link.label}
                 </Link>
               ))}
-              <div className="pt-2 border-t border-white/[0.06]">
-                <Button
-                  variant="ghost"
-                  className="w-full justify-start text-[#A1A1AA] hover:text-[#FAFAFA] hover:bg-white/5"
-                >
-                  登录
-                </Button>
-              </div>
+
             </div>
           </motion.div>
         )}
